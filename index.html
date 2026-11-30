@@ -1,0 +1,797 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lux Label | Edelstahlschmuck, wasserfest &amp; hypoallergen</title>
+<meta name="description" content="Lux Label bei Das Schmuck Paradies: wasserfester Edelstahlschmuck, nickelfrei und hypoallergen. Gratisversand ab 75 € in Deutschland.">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="Lux Label | Schmuck für jeden Tag">
+<meta property="og:description" content="100 % wasserfester Edelstahlschmuck, erhältlich bei Das Schmuck Paradies.">
+<meta property="og:image" content="og-image.png">
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiMxRDFEMUIiLz48cGF0aCBkPSJNMzIgMTBsMjAgMjItMjAgMjItMjAtMjJ6IiBmaWxsPSJub25lIiBzdHJva2U9IiNENEFGMzciIHN0cm9rZS13aWR0aD0iMyIvPjx0ZXh0IHg9IjMyIiB5PSI0MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9Ikdlb3JnaWEsc2VyaWYiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNENEFGMzciPkxMPC90ZXh0Pjwvc3ZnPg==">
+<style>
+@font-face{font-family:"DM Sans";src:url(assets/fonts/dmsans.woff) format("woff");font-weight:300 700;font-display:swap}
+@font-face{font-family:"Playfair";src:url(assets/fonts/playfair.woff) format("woff");font-weight:400 700;font-display:swap}
+@font-face{font-family:"Playfair";src:url(assets/fonts/playfair-italic.woff) format("woff");font-weight:400 700;font-style:italic;font-display:swap}
+:root{
+  --zwart:#1D1D1B;      
+  --wijn-d:#121211;     
+  --goud:#D4AF37;       
+  --rood:#A88523;       
+  --roze:#FAF9F6;       
+  --roze-2:#F3F1EC;     
+  --tekst:#1D1D1B;
+  --zacht:#5A5A58;      
+  --lijn:rgba(29,29,27,.10);
+  --kop-h:76px;
+  --schaduw:0 24px 60px -28px rgba(29,29,27,.28),0 2px 6px rgba(29,29,27,.04);
+  --serif:"Playfair",Georgia,serif;
+  --sans:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--kop-h) + 12px);-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);color:var(--tekst);background:#fff;line-height:1.6;font-size:17px;overflow-x:hidden;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+p,li,small,figcaption,blockquote,summary{overflow-wrap:break-word;hyphens:manual}
+
+a{color:inherit}
+:focus-visible{outline:3px solid var(--goud);outline-offset:3px;border-radius:6px}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 24px}
+section{padding:100px 0}
+.licht{background:var(--roze)}
+.creme{background:var(--roze-2)}
+.donker{background:var(--zwart);color:#fff}
+h1,h2,h3{hyphens:manual;overflow-wrap:break-word;font-family:var(--sans);font-weight:700;text-transform:uppercase;letter-spacing:-.01em;line-height:1.05}
+h2{font-size:clamp(2rem,4.2vw,3.2rem);margin-bottom:18px}
+h3{font-size:1.05rem;letter-spacing:.02em}
+h1 em,h2 em,h3 em{font-family:var(--serif);font-style:italic;font-weight:500;text-transform:none;color:var(--rood);letter-spacing:0}
+.donker h2 em,.donker h3 em{color:var(--goud)}
+.lead{color:var(--zacht);font-size:1.08rem;max-width:620px}
+.lead,p,li,summary,blockquote{text-wrap:pretty}
+h1,h2,h3{text-wrap:balance}
+.donker .lead{color:rgba(255,255,255,.72)}
+.pil{display:inline-flex;align-items:center;gap:9px;font-size:.74rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;background:var(--roze-2);color:var(--zwart);padding:8px 15px;border-radius:999px;margin-bottom:20px;max-width:100%;overflow-wrap:anywhere}
+.creme .pil,.licht .pil{background:#fff}
+.donker .pil{background:rgba(255,255,255,.08);color:#fff}
+.pil::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--goud)}
+.knop{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 30px;border-radius:999px;font:700 .84rem/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;text-decoration:none;white-space:nowrap;max-width:100%;cursor:pointer;border:1.5px solid transparent;transition:background .35s,color .35s,box-shadow .35s,border-color .35s}
+.knop-goud{background:var(--goud);color:var(--zwart);box-shadow:0 14px 32px -14px rgba(212,175,55,.75)}
+.knop-goud:hover{background:#c9a22c}
+.knop-donker{background:var(--zwart);color:#fff}
+.knop-donker:hover{background:#000}
+.knop-rand{background:#fff;color:var(--zwart);border-color:var(--zwart)}
+.knop-rand:hover{background:var(--zwart);color:#fff}
+.donker .knop-rand{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.knop svg{width:16px;height:16px;flex:none}
+.knop svg:not([fill]){fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.knoppen{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.kaart{background:#fff;border:1px solid var(--lijn);border-radius:24px;box-shadow:var(--schaduw)}
+.kop-sectie{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:44px}
+.centr{text-align:center}.centr .lead{margin:0 auto}
+.pijl{font-weight:700;font-size:.85rem;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;border-bottom:1.5px solid var(--goud);padding-bottom:3px;display:inline-block;white-space:nowrap}
+
+
+.kop{position:sticky;top:0;z-index:50;height:var(--kop-h);background:#fff;border-bottom:1px solid var(--lijn);box-shadow:0 8px 24px -18px rgba(29,29,27,.35)}
+.kop .wrap{height:100%;display:flex;align-items:center;justify-content:space-between;gap:24px}
+
+.logo{font-family:var(--serif);font-weight:600;font-size:1.45rem;letter-spacing:.14em;text-decoration:none;color:var(--zwart);white-space:nowrap}
+.menu{display:flex;gap:26px;list-style:none}
+.menu a{text-decoration:none;font-size:.8rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--zacht)}
+.menu a:hover{color:var(--zwart)}
+.kop .knop{min-height:46px;padding:0 22px;font-size:.76rem}
+.hamb{display:none;width:48px;height:48px;border-radius:50%;border:1px solid var(--lijn);background:#fff;cursor:pointer;align-items:center;justify-content:center}
+.hamb span,.hamb span::before,.hamb span::after{display:block;width:20px;height:2px;background:var(--zwart);position:relative;transition:transform .3s,background .3s}
+.hamb span::before,.hamb span::after{content:"";position:absolute;left:0}
+.hamb span::before{top:-6px}.hamb span::after{top:6px}
+.hamb[aria-expanded=true] span{background:transparent}
+.hamb[aria-expanded=true] span::before{transform:translateY(6px) rotate(45deg)}
+.hamb[aria-expanded=true] span::after{transform:translateY(-6px) rotate(-45deg)}
+.paneel{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--lijn);box-shadow:0 30px 50px -30px rgba(29,29,27,.4);max-height:calc(100svh - var(--kop-h));overflow-y:auto;opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .3s,transform .3s,visibility .3s}
+.paneel.open{opacity:1;visibility:visible;transform:none}
+.paneel ul{list-style:none;padding:12px 24px}
+.paneel li a{display:block;padding:15px 0;border-bottom:1px solid var(--lijn);text-decoration:none;font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:.9rem}
+.paneel .knop{width:calc(100% - 48px);margin:8px 24px 26px}
+@media(max-width:1100px){.kop nav .menu,.kop .wrap>.knop{display:none}.hamb{display:inline-flex}}
+
+
+.hero{padding:0;position:relative;display:flex;justify-content:flex-end;align-items:center;background:var(--zwart);height:calc(100svh - var(--kop-h));min-height:600px;max-height:900px;overflow:hidden;color:#fff}
+.hero-foto{position:absolute;top:0;bottom:0;left:0;width:min(62%,1000px);overflow:hidden}
+.hero-foto img,.hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%}
+.hero-video{opacity:0;transition:opacity .8s}
+.hero-video.speelt{opacity:1}
+@media(prefers-reduced-motion:reduce){.js [data-pagina].actief{animation:none}.hero-video{display:none}}
+.hero-foto::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(29,29,27,0) 0%,rgba(29,29,27,0) 50%,rgba(29,29,27,.55) 78%,var(--zwart) 100%),linear-gradient(0deg,rgba(29,29,27,.28),rgba(29,29,27,0) 35%)}
+.hero-tekst{position:relative;z-index:1;display:flex;flex-direction:column;justify-content:center;box-sizing:content-box;width:min(600px,46vw);padding:60px max(24px,calc((100vw - 1180px)/2 + 24px)) 60px 24px}
+.hero h1{font-size:clamp(2.6rem,4.6vw,4.6rem);line-height:.98;margin-bottom:22px;color:#fff;text-shadow:0 2px 24px rgba(0,0,0,.25)}
+.hero h1 em{display:block;font-size:.92em;margin-top:6px;color:var(--goud)}
+.hero .regel{font-size:.86rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.78);margin-bottom:22px}
+.hero p.intro{color:rgba(255,255,255,.86);max-width:520px;font-size:1.05rem}
+.hero .pil{background:rgba(255,255,255,.94)!important;align-self:flex-start}
+.hero-onder{display:flex;flex-wrap:wrap;align-items:center;gap:22px 30px;margin-top:36px;padding-top:28px;border-top:1px solid rgba(255,255,255,.18)}
+.vinkjes{list-style:none;display:grid;gap:6px;font-size:.92rem;font-weight:600;color:#fff}
+.vinkjes li{display:flex;align-items:center;gap:10px}
+.vinkjes li::before{content:"";width:18px;height:18px;flex:none;border-radius:50%;background:var(--goud) url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 24 24%27%3E%3Cpath d=%27M6 12l4 4 8-8%27 fill=%27none%27 stroke=%27%231D1D1B%27 stroke-width=%273%27/%3E%3C/svg%3E") center/12px no-repeat}
+.hero-knoppen{display:flex;flex-wrap:wrap;gap:12px}
+.hero .knop-rand{background:transparent;color:#fff;border-color:rgba(255,255,255,.7)}
+.hero .knop-rand:hover{background:#fff;color:var(--zwart)}
+@media(max-width:1100px) and (min-width:861px){.hero-foto{width:68%}.hero-tekst{width:min(520px,50vw)}.hero-foto::after{background:linear-gradient(90deg,rgba(29,29,27,0) 0%,rgba(29,29,27,.1) 40%,rgba(29,29,27,.7) 75%,var(--zwart) 100%)}}
+@media(max-width:860px){
+  .hero{display:block;height:auto;min-height:0;max-height:none}
+  .hero-foto{left:0;right:0;top:0;bottom:auto;width:auto;height:clamp(460px,128vw,760px)}
+  .hero-foto img,.hero-video{object-position:50% 42%}
+  .hero-foto::after{background:linear-gradient(180deg,rgba(29,29,27,0) 0%,rgba(29,29,27,0) 34%,rgba(29,29,27,.55) 62%,rgba(29,29,27,.92) 86%,var(--zwart) 100%)}
+  .hero-tekst{box-sizing:border-box;width:auto;padding:clamp(250px,70vw,430px) 24px 46px}
+  .hero h1{font-size:clamp(2.6rem,9vw,4.2rem)}
+  .hero .pil{white-space:nowrap;font-size:.68rem;letter-spacing:.11em;padding:8px 14px;gap:8px}
+  .hero-knoppen{width:100%}
+  .hero .regel{white-space:nowrap;font-size:.74rem;letter-spacing:.1em}
+}
+@media(max-width:340px){
+  .hero .regel{font-size:.64rem;letter-spacing:.07em}
+}
+@media(max-width:300px){
+  .hero .regel{font-size:.6rem;letter-spacing:.04em}
+  .pijl{white-space:normal}
+  .faq-grid details{padding:2px 16px}
+  .faq-grid summary{font-size:.92rem;padding-right:24px}
+  .hero .pil{font-size:.6rem;letter-spacing:.07em;padding:7px 12px;gap:7px}
+}
+@media(max-width:600px){
+  .hero-onder .knop{width:100%}
+}
+
+.tegel{flex:none;width:52px;height:52px;border-radius:16px;background:var(--roze-2);display:grid;place-items:center;color:var(--rood);transition:background .6s cubic-bezier(.4,0,.2,1),color .6s cubic-bezier(.4,0,.2,1)}
+.tegel svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+
+
+.kol-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
+.kol{overflow:hidden;display:flex;flex-direction:column;text-decoration:none}
+.kol .foto{aspect-ratio:4/5;overflow:hidden;background:var(--roze-2)}
+.kol .foto img{width:100%;height:100%;object-fit:cover;transition:transform .9s cubic-bezier(.4,0,.2,1)}
+.kol .foto.wit{background:#efe6cc}
+.kol .foto.wit img{mix-blend-mode:multiply}
+.kol:hover .foto img{transform:scale(1.04)}
+.kol .info{padding:18px 20px 20px;display:flex;flex-direction:column;gap:4px;flex:1}
+.kol h3{font-size:1rem}
+.kol .meta{font-size:.86rem;color:var(--zacht)}
+.kol .rij{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:12px}
+.kol .prijs{font-weight:700}
+.kol .mini{font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;border:1.5px solid var(--zwart);border-radius:999px;padding:8px 13px;white-space:nowrap}
+.kol:hover .mini{background:var(--zwart);color:#fff}
+.onder-noot{margin-top:30px;color:var(--zacht);font-size:.95rem}
+.kol-dots{display:none;justify-content:center;gap:8px;margin-top:4px}
+.kol-dots button{width:8px;height:8px;padding:0;border:0;border-radius:999px;background:rgba(29,29,27,.2);cursor:pointer;transition:width .35s,background .35s}
+.kol-dots button[aria-current=true]{width:24px;background:var(--goud)}
+
+@media(max-width:980px){
+  .kol-grid{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:44%;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;margin:0 -24px;padding:6px 24px 28px;scroll-padding:0 24px}
+  .kol-grid::-webkit-scrollbar{display:none}
+  .kol{scroll-snap-align:start}
+  .js .kol-grid .onthul{opacity:1;transform:none}
+  #koldots{display:flex}
+}
+@media(max-width:760px){.kol-grid{grid-auto-columns:76%;margin:0 -20px;padding:6px 20px 28px;scroll-padding:0 20px}}
+
+
+.prijs-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.pk{padding:34px;transition:background .6s cubic-bezier(.4,0,.2,1),color .6s cubic-bezier(.4,0,.2,1),border-color .6s cubic-bezier(.4,0,.2,1),box-shadow .6s cubic-bezier(.4,0,.2,1)}
+.pk-kop{display:flex;align-items:center;gap:16px;margin-bottom:22px}
+.pk-kop h3{font-size:1.15rem;hyphens:manual;overflow-wrap:anywhere;min-width:0}
+.pk ul{list-style:none}
+.pk li{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--lijn);transition:border-color .6s cubic-bezier(.4,0,.2,1)}
+.pk li:last-child{border-bottom:0}
+.pk li small{display:block;font-size:.83rem;color:var(--zacht);transition:color .6s cubic-bezier(.4,0,.2,1)}
+.pk li>span{flex:1 1 auto;min-width:0}
+.pk li b{flex:0 1 auto;max-width:48%;text-align:right;overflow-wrap:break-word;hyphens:manual}
+.kaart{overflow-wrap:break-word}
+@media(max-width:480px){.pk{padding:22px 20px}.pk li{flex-direction:column;gap:2px}.pk li b{max-width:none;text-align:left;hyphens:manual;color:var(--rood)}.pk.actief li b{color:var(--goud)}}
+.pk .groot{font-family:var(--serif);font-size:3.4rem;font-weight:600;line-height:1;margin:4px 0 6px}
+.pk a.pijl{display:inline-block;margin-top:18px}
+.pk.actief{background:var(--zwart);color:#fff;border-color:var(--zwart);box-shadow:0 34px 70px -30px rgba(29,29,27,.6)}
+.pk.actief li{border-color:rgba(255,255,255,.14)}
+.pk.actief li small,.pk.actief p{color:rgba(255,255,255,.7)}
+.pk.actief .tegel{background:rgba(212,175,55,.16);color:var(--goud)}
+.pk p{color:var(--zacht);transition:color .6s cubic-bezier(.4,0,.2,1)}
+@media(hover:hover) and (min-width:1025px){.pk:hover{background:var(--zwart);color:#fff;border-color:var(--zwart);transform:translateY(-4px)}.pk:hover li{border-color:rgba(255,255,255,.14)}.pk:hover li small,.pk:hover p{color:rgba(255,255,255,.7)}.pk:hover .tegel{background:rgba(212,175,55,.16);color:var(--goud)}}
+.pk{transition-property:background,color,border-color,box-shadow,transform}
+.noot{margin-top:26px;font-size:.88rem;color:var(--zacht)}
+@media(max-width:860px){
+  .pk{padding:26px}
+  
+  .prijs-grid{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:70%;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;margin:0 -24px;padding:6px 24px 28px;scroll-padding:0 24px}
+  .prijs-grid::-webkit-scrollbar{display:none}
+  .prijs-grid .pk{scroll-snap-align:start}
+  .js .prijs-grid .onthul{opacity:1;transform:none}
+  #pkdots{display:flex}
+}
+@media(max-width:760px){.prijs-grid{grid-auto-columns:86%;margin:0 -20px;padding:6px 20px 28px;scroll-padding:0 20px}}
+
+
+.look-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.look-grid figure{position:relative;border-radius:20px;overflow:hidden;aspect-ratio:4/5;background:var(--roze-2)}
+.look-grid img{width:100%;height:100%;object-fit:cover}
+.look-grid figcaption{position:absolute;left:12px;bottom:12px;right:12px;width:max-content;max-width:calc(100% - 24px);background:rgba(255,255,255,.92);border-radius:999px;padding:7px 13px;font-size:.74rem;font-weight:700;letter-spacing:.06em}
+@media(max-width:860px){.look-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.look-grid figcaption{font-size:.66rem;padding:6px 10px}}
+
+
+.verhaal{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:70px;align-items:start}
+.tijdlijn{position:relative;list-style:none;padding-left:0}
+.tijdlijn::before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:rgba(255,255,255,.14)}
+.tijdlijn .vul{position:absolute;left:7px;top:8px;width:2px;height:0;background:var(--goud);transition:height .2s linear}
+.tijdlijn li{position:relative;display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 22px;padding:0 0 52px 40px;opacity:.38;transition:opacity .7s}
+.tijdlijn li:last-child{padding-bottom:0}
+.tijdlijn li.aan{opacity:1}
+.tijdlijn li::before{content:"";position:absolute;left:0;top:8px;width:16px;height:16px;border-radius:50%;background:var(--zwart);border:2px solid rgba(255,255,255,.4);transition:background .6s,border-color .6s}
+.tijdlijn li.aan::before{background:var(--goud);border-color:var(--goud)}
+.jaar{font-family:var(--serif);font-size:2.4rem;font-weight:600;line-height:1;color:var(--goud);font-variant-numeric:tabular-nums;grid-row:span 2}
+.tijdlijn h3{font-size:.95rem;color:#fff}
+.tijdlijn p{color:rgba(255,255,255,.7);font-size:.95rem}
+.citaat{margin:34px 0 0;padding:26px 28px;border-left:3px solid var(--goud);background:rgba(255,255,255,.05);border-radius:0 18px 18px 0;font-family:var(--serif);font-style:italic;font-size:1.25rem;line-height:1.5}
+.citaat cite{display:block;margin-top:12px;font-family:var(--sans);font-style:normal;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.6)}
+.feiten{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:34px}
+.feit{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:22px;padding:24px}
+.feit .tegel{background:rgba(212,175,55,.16);color:var(--goud);margin-bottom:16px}
+.feit h3{font-size:.92rem;margin-bottom:8px}
+.feit p{color:rgba(255,255,255,.7);font-size:.93rem;line-height:1.55}
+@media(max-width:980px){.verhaal{grid-template-columns:minmax(0,1fr);gap:56px}}
+
+@media(max-width:760px){
+  .verhaal{gap:34px}
+  .verhaal .lead{margin-bottom:30px!important}
+  .tijdlijn li{grid-template-columns:64px minmax(0,1fr);gap:2px 12px;padding:0 0 26px 30px}
+  .tijdlijn li::before{width:14px;height:14px;top:5px}
+  .tijdlijn::before,.tijdlijn .vul{left:6px}
+  .jaar{font-size:1.5rem}
+  .tijdlijn h3{font-size:.84rem}
+  .tijdlijn p{font-size:.9rem;line-height:1.5}
+  .citaat{margin-top:0;padding:18px 20px;font-size:1.04rem;border-radius:0 16px 16px 0}
+  .citaat cite{margin-top:8px;font-size:.72rem}
+  .feiten{grid-template-columns:minmax(0,1fr);gap:10px;margin-top:18px}
+  .feit{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:14px;align-items:start;padding:16px 18px;border-radius:18px}
+  .feit .tegel{grid-row:span 2;width:42px;height:42px;border-radius:12px;margin:0}
+  .feit .tegel svg{width:21px;height:21px}
+  .feit h3{font-size:.8rem;margin:2px 0 4px;letter-spacing:.04em}
+  .feit p{font-size:.88rem;line-height:1.5;hyphens:manual}
+}
+
+
+.faq-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:44px;text-align:left}
+.faq-grid details{background:#fff;border:1px solid var(--lijn);border-radius:20px;padding:4px 24px;box-shadow:0 14px 34px -26px rgba(29,29,27,.3)}
+.faq-grid details{min-width:0}
+.faq-grid summary{cursor:pointer;list-style:none;padding:20px 30px 20px 0;font-weight:700;position:relative}
+.faq-grid summary::-webkit-details-marker{display:none}
+.faq-grid summary::after{content:"+";position:absolute;right:0;top:50%;transform:translateY(-50%);font-size:1.5rem;color:var(--rood);transition:transform .3s}
+.faq-grid details[open] summary::after{transform:translateY(-50%) rotate(45deg)}
+.faq-grid details p{padding:0 0 22px;color:var(--zacht)}
+.faq-grid .kolom{display:grid;gap:16px;align-content:start;min-width:0}
+@media(max-width:860px){.faq-grid{grid-template-columns:minmax(0,1fr)}}
+
+
+.contact{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr) minmax(0,.8fr);gap:34px;align-items:start}
+.form{padding:30px}
+.schakel{display:grid;grid-template-columns:1fr 1fr;background:var(--roze-2);border-radius:999px;padding:5px;margin-bottom:22px}
+.schakel button{min-height:46px;border:0;border-radius:999px;background:transparent;font:700 .78rem var(--sans);letter-spacing:.08em;text-transform:uppercase;cursor:pointer;color:var(--zacht)}
+.schakel button[aria-pressed=true]{background:var(--zwart);color:#fff}
+.form label{display:block;font-weight:700;font-size:.84rem;margin:16px 0 8px}
+.form .chips{margin:0}
+.form .chips button{border:1.5px solid var(--lijn);background:#fff;border-radius:999px;padding:10px 16px;font:600 .88rem var(--sans);cursor:pointer;min-height:44px}
+.form .chips button[aria-pressed=true]{border-color:var(--zwart);background:var(--zwart);color:#fff}
+.form input,.form textarea{width:100%;min-height:52px;border:1.5px solid var(--lijn);border-radius:16px;padding:14px 16px;font:16px var(--sans);background:#fff;color:var(--tekst)}
+.form textarea{min-height:110px;resize:vertical}
+.form input:focus,.form textarea:focus{border-color:var(--goud);outline:none}
+.fout{display:none;color:#b3261e;font-size:.84rem;margin-top:6px}
+.fout.zie{display:block}
+.form .knop{width:100%;margin-top:22px}
+.form .klein{font-size:.8rem;color:var(--zacht);margin-top:10px;text-align:center}
+.lijst{list-style:none;display:grid;gap:16px}
+.lijst a{display:flex;gap:14px;align-items:center;text-decoration:none}
+.cirkel{flex:none;width:50px;height:50px;border-radius:50%;background:var(--roze-2);display:grid;place-items:center;color:var(--rood)}
+.cirkel svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.lijst b{display:block;font-size:.95rem}.lijst small{color:var(--zacht);font-size:.84rem;word-break:break-word}
+.geen-js{display:none}
+@media(max-width:1020px){.contact{grid-template-columns:minmax(0,1fr)}}
+
+
+.insta{text-align:center}
+.insta .knoppen{justify-content:center}
+.ig-ring{width:92px;height:92px;border-radius:50%;padding:3px;background:conic-gradient(from 200deg,#feda75,#fa7e1e,#d62976,#962fbf,#4f5bd5,#feda75);margin:0 auto 22px}
+.ig-ring div{width:100%;height:100%;border-radius:50%;background:#fff;display:grid;place-items:center;font-family:var(--serif);font-weight:600;font-size:1.5rem;letter-spacing:.06em}
+.cijfers{display:flex;justify-content:center;gap:clamp(24px,6vw,70px);margin:26px 0 6px;flex-wrap:wrap}
+.cijfers b{display:block;font-family:var(--serif);font-size:2.2rem;font-weight:600;line-height:1.1}
+.cijfers span{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--zacht)}
+
+
+.impressum{padding:100px 0;background:var(--roze)}
+.js .impressum.actief{min-height:calc(100svh - var(--kop-h))}
+.imp-grid{margin-top:30px!important}
+.imp-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px;margin-top:18px;font-size:.93rem;color:var(--zacht)}
+.imp-grid b{color:var(--zwart)}
+@media(max-width:860px){.imp-grid{grid-template-columns:minmax(0,1fr)}}
+.voet{background:var(--wijn-d);color:rgba(255,255,255,.72);padding:80px 0 30px;font-size:.93rem}
+.voet-grid{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:40px}
+.voet .logo{color:#fff;display:inline-block;margin-bottom:14px}
+.voet h4{color:#fff;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;margin-bottom:16px}
+.voet ul{list-style:none;display:grid;gap:9px}
+.voet a{text-decoration:none}.voet a:hover{color:var(--goud)}
+.voet-onder{margin-top:60px;padding-top:24px;border-top:1px solid rgba(255,255,255,.1);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:.82rem;color:rgba(255,255,255,.5)}
+@media(max-width:900px){.voet-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.voet-grid>div:first-child{grid-column:1/-1}}
+@media(max-width:520px){.voet-grid{grid-template-columns:minmax(0,1fr)}}
+
+
+.paginas{min-height:calc(100svh - var(--kop-h))}
+.js [data-pagina]{display:none}
+.js [data-pagina].actief{display:block;animation:paginaIn .45s cubic-bezier(.2,.7,.2,1)}
+.js .hero[data-pagina].actief{display:flex}
+@keyframes paginaIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.menu a[aria-current=page],.paneel a[aria-current=page]{color:var(--zwart);box-shadow:inset 0 -2px 0 var(--goud)}
+.paneel a[aria-current=page]{box-shadow:none;color:var(--rood)}
+@media(max-width:860px){.js .hero[data-pagina].actief{display:block}}
+
+.js .onthul{opacity:0;transform:translateY(26px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.js .onthul.zichtbaar{opacity:1;transform:none}
+@media(max-width:760px){.lead{text-wrap:balance}section{padding:68px 0}.wrap{padding:0 20px}.kop-sectie{margin-bottom:30px}:root{--kop-h:64px}.logo{font-size:1.2rem}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}.js .onthul{opacity:1;transform:none}}
+
+.start-info{padding:90px 0 80px}
+.start-kop{text-align:center;max-width:720px;margin:0 auto 44px}
+.start-kop .lead{margin:0 auto}
+.usp-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.usp{padding:28px 24px;display:flex;flex-direction:column;gap:10px;height:100%}
+.usp .tegel{width:52px;height:52px;border-radius:16px;background:var(--roze-2);display:grid;place-items:center;color:var(--goud-d,#a8852a)}
+.usp .tegel svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.usp h3{font-size:1.25rem;margin:6px 0 0}
+.usp p{color:var(--zacht);font-size:.97rem;margin:0}
+.start-kol{padding:90px 0}
+.mini-kol{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.mk{position:relative;display:block;border-radius:22px;overflow:hidden;aspect-ratio:3/4;text-decoration:none;color:#fff;box-shadow:var(--schaduw)}
+.mk img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.mk:hover img{transform:scale(1.04)}
+.mk span{position:absolute;left:0;right:0;bottom:0;padding:44px 18px 16px;background:linear-gradient(180deg,rgba(0,0,0,0),rgba(0,0,0,.62));display:flex;flex-direction:column;gap:2px}
+.mk b{font-family:var(--serif,Georgia,serif);font-size:1.3rem;font-weight:600}
+.mk small{font-size:.86rem;opacity:.9}
+.start-service{padding:70px 0 90px}
+.service-balk{display:flex;align-items:center;justify-content:space-between;gap:28px;padding:30px 34px;flex-wrap:wrap}
+.service-balk h3{font-size:1.35rem;margin:0 0 6px}
+.service-balk p{color:var(--zacht);margin:0;max-width:560px}
+.service-knoppen{display:flex;gap:12px;flex-wrap:wrap}
+@media(max-width:1000px){.usp-grid,.mini-kol{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){
+  .start-info,.start-kol{padding:64px 0}
+  .start-service{padding:48px 0 64px}
+  .start-kop{text-align:left;margin-bottom:28px}
+  .usp-grid{gap:12px}
+  .usp{padding:20px 16px}
+  .usp .tegel{width:44px;height:44px;border-radius:13px}
+  .usp h3{font-size:1.05rem}
+  .usp p{font-size:.9rem}
+  .mini-kol{gap:12px}
+  .mk{border-radius:18px}
+  .mk span{padding:36px 14px 12px}
+  .mk b{font-size:1.1rem}
+  .service-balk{padding:24px 20px}
+  .service-knoppen,.service-knoppen .knop{width:100%}
+}
+@media(max-width:760px){
+  .usp-grid{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:80%;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;margin:0 -20px;padding:6px 20px 24px;scroll-padding:0 20px}
+  .usp-grid::-webkit-scrollbar{display:none}
+  .usp-grid .usp{scroll-snap-align:start}
+  .js .usp-grid .onthul{opacity:1;transform:none}
+  #uspdots{display:flex}
+}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Schmuck Paradies GmbH", "alternateName": "Das Schmuck Paradies", "url": "https://www.dasschmuckparadies.de", "email": "info@dasschmuckparadies.de", "telephone": "+4915207349274", "vatID": "DE368707999", "address": {"@type": "PostalAddress", "streetAddress": "Bismarckstraße 100", "postalCode": "41061", "addressLocality": "Mönchengladbach", "addressCountry": "DE"}, "sameAs": ["https://www.instagram.com/dasschmuckparadies/", "https://www.facebook.com/people/Dasschmuckparadiesde/61552113660767/"], "brand": {"@type": "Brand", "name": "Lux Label", "description": "100 % wasserfester Edelstahlschmuck, nickelfrei und hypoallergen."}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Aus welchem Material besteht der Schmuck?", "acceptedAnswer": {"@type": "Answer", "text": "Der Schmuck besteht aus hochwertigem Edelstahl, auch als rostfreier Stahl bekannt. Bei jedem Produkt findest du weitere Informationen zum Material und zur Ausführung."}}, {"@type": "Question", "name": "Ist der Schmuck wasserfest?", "acceptedAnswer": {"@type": "Answer", "text": "Der Edelstahlschmuck ist wasserfest und verfärbt sich nicht. Beachte bei Schmuckstücken mit zusätzlichen Materialien auch die jeweiligen Produktinformationen."}}, {"@type": "Question", "name": "Ist der Schmuck nickelfrei?", "acceptedAnswer": {"@type": "Answer", "text": "Der Schmuck ist nickelfrei und hypoallergen. Die individuelle Verträglichkeit eines Materials kann jedoch von Person zu Person unterschiedlich sein."}}, {"@type": "Question", "name": "Ist der Schmuck verstellbar?", "acceptedAnswer": {"@type": "Answer", "text": "Viele Schmuckstücke sind verstellbar. In den Produktinformationen findest du die Maße und erfährst, ob du die Größe anpassen kannst."}}, {"@type": "Question", "name": "Wo kann ich Lux Label kaufen?", "acceptedAnswer": {"@type": "Answer", "text": "Du kannst den Schmuck auf www.dasschmuckparadies.de bestellen, auch ohne Kundenkonto."}}, {"@type": "Question", "name": "Wie hoch sind die Versandkosten?", "acceptedAnswer": {"@type": "Answer", "text": "Ab einem Bestellwert von 75 € ist der Versand innerhalb Deutschlands kostenlos. Bei Bestellungen unter 75 € betragen die Versandkosten 5,95 €. Versendet wird nach Deutschland."}}, {"@type": "Question", "name": "Wann wird meine Bestellung versendet und wie lange dauert die Lieferung?", "acceptedAnswer": {"@type": "Answer", "text": "Deine Bestellung wird innerhalb von 1 bis 2 Werktagen mit GLS versendet. Die Lieferzeit beträgt 2 bis 4 Werktage. Über den Link zur Sendungsverfolgung von GLS siehst du den aktuellen Status deines Pakets."}}, {"@type": "Question", "name": "Welche Zahlungsmethoden kann ich nutzen?", "acceptedAnswer": {"@type": "Answer", "text": "Beim Bezahlen siehst du, welche Zahlungsmethoden für deine Bestellung verfügbar sind. Die Preise enthalten die Mehrwertsteuer, die Versandkosten werden beim Bezahlen separat ausgewiesen."}}, {"@type": "Question", "name": "Kann ich meine Bestellung noch ändern oder stornieren?", "acceptedAnswer": {"@type": "Answer", "text": "Kontaktiere den Kundenservice so schnell wie möglich und gib deine Bestellnummer an. Sobald deine Bestellung bearbeitet oder versendet wurde, ist eine Änderung oder Stornierung möglicherweise nicht mehr möglich."}}, {"@type": "Question", "name": "Kann ich meine Bestellung zurückgeben?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Teile innerhalb von 14 Tagen nach Erhalt mit, dass du deine Bestellung ganz oder teilweise zurückgeben möchtest, über dein Kundenkonto oder per Mail an info@dasschmuckparadies.de. Danach hast du weitere 14 Tage für die Rücksendung. Leg bitte die originale Schmuckkarte, die Originalverpackung sowie deinen Namen und deine Bestellnummer bei. Die Rücksendekosten trägst du selbst."}}, {"@type": "Question", "name": "Wann erhalte ich mein Geld zurück?", "acceptedAnswer": {"@type": "Answer", "text": "In der Regel innerhalb von 5 Werktagen nach Eingang und Bearbeitung deiner Rücksendung, über dieselbe Zahlungsmethode wie bei deiner Bestellung. Gibst du die gesamte Bestellung zurück, werden auch die Versandkosten von 5,95 € erstattet, bei einer Teilrücksendung nicht."}}, {"@type": "Question", "name": "Habe ich eine Garantie auf meinen Schmuck?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, auf alle Schmuckstücke gibt es eine freiwillige Händlergarantie von 30 Tagen. Schäden durch unsachgemäßen Gebrauch, normale Abnutzung und Verlust sind davon ausgeschlossen. Deine gesetzlichen Rechte bleiben uneingeschränkt bestehen."}}, {"@type": "Question", "name": "Wann ist der Kundenservice erreichbar?", "acceptedAnswer": {"@type": "Answer", "text": "Montag bis Freitag von 9:30 bis 17 Uhr, per Mail an info@dasschmuckparadies.de oder per WhatsApp unter +49 1520 7349274."}}, {"@type": "Question", "name": "Gibt es Geschenkgutscheine?", "acceptedAnswer": {"@type": "Answer", "text": "Nein, Geschenkgutscheine werden derzeit nicht verkauft."}}]}</script>
+</head>
+<body>
+<header class="kop">
+  <div class="wrap">
+    <a class="logo" href="#start" aria-label="Lux Label, zum Seitenanfang">LUX LABEL</a>
+    <nav aria-label="Hauptmenü">
+      <ul class="menu">
+        <li><a href="#kollektionen">Kollektionen</a></li>
+        <li><a href="#service">Versand</a></li>
+        <li><a href="#lookbook">Lookbook</a></li>
+        <li><a href="#ueber-uns">Über uns</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#kontakt">Kontakt</a></li>
+      </ul>
+    </nav>
+    <a class="knop knop-donker" href="https://www.dasschmuckparadies.de" rel="noopener">Zum Shop</a>
+    <button class="hamb" type="button" aria-expanded="false" aria-controls="paneel" aria-label="Menü öffnen"><span></span></button>
+  </div>
+  <div class="paneel" id="paneel">
+    <ul>
+      <li><a href="#kollektionen">Kollektionen</a></li>
+      <li><a href="#service">Versand &amp; Service</a></li>
+      <li><a href="#lookbook">Lookbook</a></li>
+      <li><a href="#ueber-uns">Über uns</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#kontakt">Kontakt</a></li>
+    </ul>
+    <a class="knop knop-goud" href="https://www.dasschmuckparadies.de" rel="noopener">Zum Shop</a>
+  </div>
+</header>
+
+<main id="top" class="paginas">
+<section class="hero" data-pagina="start">
+  <div class="hero-tekst">
+    <span class="pil" style="background:#fff">100&nbsp;% wasserfester Edelstahlschmuck</span>
+    <h1>Schmuck für jeden Tag. <em>Dein Everyday Upgrade.</em></h1>
+    <p class="regel">Armbänder · Ketten · Ohrringe · Ringe</p>
+    <p class="intro">Jedes Schmuckstück besteht aus hochwertigem Edelstahl: farbecht, hypoallergen und mit langanhaltendem Glanz. Trendy Pieces für jeden Anlass.</p>
+    <div class="hero-onder">
+      <ul class="vinkjes"><li>Gratisversand ab 75&nbsp;€</li><li>Versand mit GLS</li><li>Nickelfrei &amp; hypoallergen</li></ul>
+      <div class="hero-knoppen">
+        <a class="knop knop-goud" href="#kollektionen">Kollektion entdecken <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="knop knop-rand" href="https://de.trustpilot.com/review/dasschmuckparadies.de" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg> Bewertungen lesen</a>
+      </div>
+    </div>
+  </div>
+  <div class="hero-foto">
+    <picture>
+      <source media="(max-width:860px)" srcset="assets/img/hero-m.webp">
+      <img src="assets/img/hero-d.webp" width="960" height="1280" alt="Hände in grauem Strick mit gestapelten goldenen Armbändern, Perlen und Ringen" fetchpriority="high">
+    </picture>
+        <video class="hero-video" autoplay muted loop playsinline preload="auto" aria-hidden="true">
+      <source src="assets/video/hero.mp4" type="video/mp4">
+    </video>
+  </div>
+</section>
+
+
+<section class="start-kol creme" data-pagina="start" aria-label="Beliebte Kollektionen">
+  <div class="wrap">
+    <div class="kop-sectie onthul">
+      <div><span class="pil">Beliebt</span><h2>Entdecke unsere <em>Kollektionen.</em></h2>
+      <p class="lead">Von zeitlosen Basics bis zu Statement Pieces. Fast alles in Gold&nbsp;oder&nbsp;Silber.</p></div>
+      <a class="pijl" href="#kollektionen">Alle Kollektionen →</a>
+    </div>
+    <div class="mini-kol">
+      <a class="mk onthul" href="https://www.dasschmuckparadies.de/collections/essentials" rel="noopener"><img src="assets/img/k-essentials.webp" loading="lazy" alt="Model mit Panzerkette, Schlangenkette und großer Creole in Gold"><span><b>Essentials</b><small>Basics für jeden Tag</small></span></a>
+      <a class="mk onthul" href="https://www.dasschmuckparadies.de/collections/alle-halsketten" rel="noopener"><img src="assets/img/k-ketten.webp" loading="lazy" alt="Grobe Gliederkette mit Herzelement am Hals, dazu Ringe"><span><b>Halsketten</b><small>Fein bis Statement</small></span></a>
+      <a class="mk onthul" href="https://www.dasschmuckparadies.de/collections/armreifen" rel="noopener"><img src="assets/img/k-armreife.webp" loading="lazy" alt="Mehrere goldfarbene Armreife gestapelt am Handgelenk"><span><b>Armreife</b><small>Zum Stapeln gemacht</small></span></a>
+      <a class="mk onthul" href="https://www.dasschmuckparadies.de/collections/creolen" rel="noopener"><img src="assets/img/k-creolen.webp" loading="lazy" alt="Model mit großen doppelten Creolen und gelayerten Ketten"><span><b>Creolen</b><small>Von zart bis XL</small></span></a>
+    </div>
+  </div>
+</section>
+
+<section class="start-info" data-pagina="start" aria-label="Das Wichtigste zu Lux Label">
+  <div class="wrap">
+    <div class="start-kop onthul">
+      <span class="pil">Das Wichtigste auf einen Blick</span>
+      <h2>Schmuck, der <em>bleibt, wie er ist.</em></h2>
+      <p class="lead">Lux Label ist Edelstahlschmuck in Gold und Silber für jeden Tag. Du bestellst in Deutschland ganz einfach bei Das Schmuck Paradies.</p>
+    </div>
+    <div class="usp-grid" id="uspgrid" tabindex="0" aria-label="Vorteile, zum Blättern wischen">
+      <article class="kaart usp onthul"><span class="tegel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c3.5 4.6 6 8 6 11a6 6 0 0 1-12 0c0-3 2.5-6.4 6-11z"/><path d="M9.5 14.5a2.6 2.6 0 0 0 2.5 2.5"/></svg></span><h3>100&nbsp;% wasserfest</h3><p>Hochwertiger Edelstahl, der sich nicht verfärbt. Duschen, Schwimmen und Sport sind kein Problem.</p></article>
+      <article class="kaart usp onthul"><span class="tegel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19C5 10 10 5 20 4c-1 10-6 15-15 15z"/><path d="M5 19l8-8"/></svg></span><h3>Nickelfrei &amp; hypoallergen</h3><p>Angenehm zu tragen, auch für empfindliche Haut. Viele Modelle sind verstellbar.</p></article>
+      <article class="kaart usp onthul"><span class="tegel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7l9-4 9 4v10l-9 4-9-4z"/><path d="M3 7l9 4 9-4M12 11v10"/></svg></span><h3>Gratisversand ab 75&nbsp;€</h3><p>Versand innerhalb von 1 bis 2 Werktagen mit GLS. Bei dir in 2 bis 4 Werktagen.</p></article>
+      <article class="kaart usp onthul"><span class="tegel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span><h3>14 Tage Rückgabe</h3><p>Dazu 30 Tage Händlergarantie auf alle Schmuckstücke. Bestellen geht auch als Gast.</p></article>
+    </div>
+    <div class="kol-dots" id="uspdots" role="group" aria-label="Vorteil wählen"></div>
+  </div>
+</section>
+
+<section class="start-service" data-pagina="start" aria-label="Kundenservice">
+  <div class="wrap">
+    <div class="service-balk kaart onthul">
+      <div>
+        <h3>Fragen zu Material, Größe oder Bestellung?</h3>
+        <p>Der Kundenservice hilft dir Montag bis Freitag von 9:30 bis 17 Uhr, per Mail oder WhatsApp.</p>
+      </div>
+      <div class="service-knoppen">
+        <a class="knop knop-goud" href="#kontakt">Kontakt</a>
+        <a class="knop knop-rand" href="#service">Versand &amp; Rückgabe</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="kollektionen" data-pagina="kollektionen">
+  <div class="wrap">
+    <div class="kop-sectie onthul">
+      <div><span class="pil">Kollektionen</span><h2>Finde deinen <em>Lieblingslook.</em></h2>
+      <p class="lead">Zeitlose Basics und Statement Pieces.<br>Fast alles in Gold&nbsp;oder&nbsp;Silber.</p></div>
+      <a class="pijl" href="https://www.dasschmuckparadies.de/collections/alle-schmuckstucke" rel="noopener">Alle Modelle ansehen →</a>
+    </div>
+    <div class="kol-grid" id="kolgrid" tabindex="0" aria-label="Kollektionen, zum Blättern wischen">
+      <a class="kaart kol onthul" href="https://www.dasschmuckparadies.de/collections/essentials" rel="noopener">
+        <div class="foto"><img src="assets/img/k-essentials.webp" width="720" height="900" loading="lazy" alt="Model mit Panzerkette, Schlangenkette und großer Creole in Gold"></div>
+        <div class="info"><h3>Essentials</h3><span class="meta">Basics für jeden Tag</span><div class="rij"><span class="prijs">Gold &amp; Silber</span><span class="mini">Ansehen</span></div></div>
+      </a>
+      <a class="kaart kol onthul" href="https://www.dasschmuckparadies.de/collections/premium-schmuck" rel="noopener">
+        <div class="foto"><img src="assets/img/k-premium.webp" width="720" height="900" loading="lazy" alt="Model mit mehreren gelayerten Charmketten in Gold"></div>
+        <div class="info"><h3>Premium</h3><span class="meta">Charms &amp; Statement Pieces</span><div class="rij"><span class="prijs">Gold &amp; Silber</span><span class="mini">Ansehen</span></div></div>
+      </a>
+      <a class="kaart kol onthul" href="https://www.dasschmuckparadies.de/collections/alle-halsketten" rel="noopener">
+        <div class="foto"><img src="assets/img/k-ketten.webp" width="720" height="900" loading="lazy" alt="Grobe Gliederkette mit Herzelement am Hals, dazu Ringe"></div>
+        <div class="info"><h3>Halsketten</h3><span class="meta">Vom feinen Kettchen bis zum Statement</span><div class="rij"><span class="prijs">Gold &amp; Silber</span><span class="mini">Ansehen</span></div></div>
+      </a>
+      <a class="kaart kol onthul" href="https://www.dasschmuckparadies.de/collections/armreifen" rel="noopener">
+        <div class="foto"><img src="assets/img/k-armreife.webp" width="666" height="832" loading="lazy" alt="Mehrere goldfarbene Armreife gestapelt am Handgelenk"></div>
+        <div class="info"><h3>Armreife</h3><span class="meta">Zum Stapeln gemacht</span><div class="rij"><span class="prijs">Gold &amp; Silber</span><span class="mini">Ansehen</span></div></div>
+      </a>
+      <a class="kaart kol onthul" href="https://www.dasschmuckparadies.de/collections/creolen" rel="noopener">
+        <div class="foto"><img src="assets/img/k-creolen.webp" width="720" height="900" loading="lazy" alt="Model mit großen doppelten Creolen und gelayerten Ketten"></div>
+        <div class="info"><h3>Creolen</h3><span class="meta">Von zart bis XL</span><div class="rij"><span class="prijs">Gold &amp; Silber</span><span class="mini">Ansehen</span></div></div>
+      </a>
+      <a class="kaart kol onthul" href="https://www.dasschmuckparadies.de/collections/perlen" rel="noopener">
+        <div class="foto"><img src="assets/img/k-perlen.webp" width="720" height="900" loading="lazy" alt="Model mit Perlenkette, Perlenring und Perlarmband"></div>
+        <div class="info"><h3>Perlen</h3><span class="meta">Perle trifft Gold</span><div class="rij"><span class="prijs">Gold &amp; Silber</span><span class="mini">Ansehen</span></div></div>
+      </a>
+      <a class="kaart kol onthul" href="https://www.dasschmuckparadies.de/collections/armbander" rel="noopener">
+        <div class="foto"><img src="assets/img/k-armbaender.webp" width="720" height="900" loading="lazy" alt="Handgelenk mit gelayerten Charmarmbändern in Gold"></div>
+        <div class="info"><h3>Armbänder</h3><span class="meta">Charms, Glieder &amp; Basics</span><div class="rij"><span class="prijs">Gold &amp; Silber</span><span class="mini">Ansehen</span></div></div>
+      </a>
+      <a class="kaart kol onthul" href="https://www.dasschmuckparadies.de/collections/liebe-freundschaft" rel="noopener">
+        <div class="foto"><img src="assets/img/k-liebe.webp" width="720" height="900" loading="lazy" alt="Zwei Handgelenke mit passenden feinen Armbändern"></div>
+        <div class="info"><h3>Liebe &amp; Freundschaft</h3><span class="meta">Herzen &amp; Partnersets</span><div class="rij"><span class="prijs">Gold &amp; Silber</span><span class="mini">Ansehen</span></div></div>
+      </a>
+    </div>
+    <div class="kol-dots" id="koldots" role="group" aria-label="Kollektion wählen"></div>
+    <p class="onder-noot onthul">Außerdem: Ringe, Strass, Piercings, Ear Cuffs und Fußkettchen. <a class="pijl" href="https://www.dasschmuckparadies.de/collections/alle-schmuckstucke" rel="noopener">Alles entdecken →</a></p>
+  </div>
+</section>
+
+<section id="service" data-pagina="service" class="creme">
+  <div class="wrap">
+    <div class="onthul" style="max-width:760px">
+      <span class="pil">Versand &amp; Service</span>
+      <h2>Bestellen, <em>ganz entspannt.</em></h2>
+      <p class="lead">In Deutschland bestellst du Lux Label bei Das Schmuck Paradies. Schnell verschickt, mit Sendungsverfolgung und fairen Rückgabebedingungen.</p>
+    </div>
+    <div class="prijs-grid" id="pkgrid" style="margin-top:44px" tabindex="0" aria-label="Versand und Service, zum Blättern wischen">
+      <article class="kaart pk onthul">
+        <div class="pk-kop"><span class="tegel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7l9-4 9 4v10l-9 4-9-4z"/><path d="M3 7l9 4 9-4M12 11v10"/></svg></span><h3>Versand</h3></div>
+        <ul>
+          <li><span>Ab 75&nbsp;€ Bestellwert<small>innerhalb Deutschlands</small></span><b>Kostenlos</b></li>
+          <li><span>Unter 75&nbsp;€<small>innerhalb Deutschlands</small></span><b>5,95 €</b></li>
+          <li><span>Versand innerhalb von<small>mit GLS, inkl. Sendungsverfolgung</small></span><b>1 bis 2 Werktagen</b></li>
+          <li><span>Lieferzeit<small>nach Deutschland</small></span><b>2 bis 4 Werktage</b></li>
+        </ul>
+        <a class="pijl" href="https://www.dasschmuckparadies.de/pages/faq" rel="noopener">Alle Versandinfos →</a>
+      </article>
+      <article class="kaart pk onthul">
+        <div class="pk-kop"><span class="tegel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span><h3>Rückgabe</h3></div>
+        <ul>
+          <li><span>Rückgabe mitteilen<small>vollständig oder teilweise</small></span><b>14 Tage</b></li>
+          <li><span>Zurücksenden<small>nach deiner Mitteilung</small></span><b>+14 Tage</b></li>
+          <li><span>Bitte beilegen<small>originale Schmuckkarte, Originalverpackung, Name und Bestellnummer</small></span><b>✓</b></li>
+          <li><span>Rücksendekosten<small>abhängig vom gewählten Versanddienstleister</small></span><b>trägst du</b></li>
+          <li><span>Händlergarantie<small>auf alle Schmuckstücke</small></span><b>30 Tage</b></li>
+        </ul>
+        <a class="pijl" href="https://www.dasschmuckparadies.de/pages/faq" rel="noopener">Rückgabe im Detail →</a>
+      </article>
+      <article class="kaart pk onthul">
+        <div class="pk-kop"><span class="tegel"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="2.5"/><path d="M2.5 10h19M6 15h4"/></svg></span><h3>Bezahlen</h3></div>
+        <ul>
+          <li><span>Zahlungsmethoden<small>beim Bezahlen siehst du, welche für deine Bestellung verfügbar sind</small></span><b>an der Kasse</b></li>
+          <li><span>Preise<small>Versandkosten werden an der Kasse separat ausgewiesen</small></span><b>inkl. MwSt.</b></li>
+          <li><span>Kundenkonto<small>Bestellen geht auch als Gast</small></span><b>Optional</b></li>
+        </ul>
+        <a class="pijl" href="https://www.dasschmuckparadies.de" rel="noopener">Zum Shop →</a>
+      </article>
+      <article class="kaart pk onthul">
+        <div class="pk-kop"><span class="tegel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c3.5 4.6 6 8 6 11a6 6 0 0 1-12 0c0-3 2.5-6.4 6-11z"/><path d="M9.5 14.5a2.6 2.6 0 0 0 2.5 2.5"/></svg></span><h3>Material &amp; Passform</h3></div>
+        <ul>
+          <li><span>Edelstahl<small>wasserfest, verfärbt nicht</small></span><b>✓</b></li>
+          <li><span>Nickelfrei<small>und hypoallergen</small></span><b>✓</b></li>
+          <li><span>Verstellbar<small>viele Modelle, Maße stehen in den Produktinfos</small></span><b>✓</b></li>
+        </ul>
+        <a class="pijl" href="#faq">Häufige Fragen →</a>
+      </article>
+    </div>
+    <div class="kol-dots" id="pkdots" role="group" aria-label="Karte wählen"></div>
+    <p class="noot onthul">Angaben laut FAQ von dasschmuckparadies.de, Stand 25. November 2026.</p>
+    <div class="knoppen onthul">
+      <a class="knop knop-goud" href="https://www.dasschmuckparadies.de" rel="noopener">Zum Shop <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="knop knop-rand" href="#kontakt">Frage stellen</a>
+    </div>
+  </div>
+</section>
+
+
+
+<section id="lookbook" data-pagina="lookbook">
+  <div class="wrap">
+    <div class="kop-sectie onthul">
+      <div><span class="pil">Lookbook</span><h2>Dein <em>Everyday Look.</em></h2>
+      <p class="lead">Wir lieben es zu sehen, wie du in deinem Schmuck strahlst.</p></div>
+      <a class="pijl" href="https://www.instagram.com/dasschmuckparadies/" target="_blank" rel="noopener">Mehr auf Instagram →</a>
+    </div>
+    <div class="look-grid">
+      <figure class="onthul"><img src="assets/img/l-0.webp" width="640" height="800" loading="lazy" alt="Model in weißem Strick mit großem Ohrring, Gliederketten, Armbändern und Ringen"><figcaption>Großer Ohrring &amp; Layering</figcaption></figure>
+      <figure class="onthul"><img src="assets/img/l-2.webp" width="640" height="800" loading="lazy" alt="Model mit gelayerten Gliederketten, Anhänger und Ringen"><figcaption>Gliederketten mit Anhänger</figcaption></figure>
+      <figure class="onthul"><img src="assets/img/l-3.webp" width="640" height="800" loading="lazy" alt="Feine Ketten mit Herzanhängern zu Blazer und Strick"><figcaption>Herzanhänger</figcaption></figure>
+      <figure class="onthul"><img src="assets/img/l-4.webp" width="640" height="800" loading="lazy" alt="Hände auf cremefarbenem Strick mit gestapelten goldenen Armbändern und Ringen"><figcaption>Armbänder &amp; Ringe gestapelt</figcaption></figure>
+      <figure class="onthul"><img src="assets/img/l-5.webp" width="640" height="800" loading="lazy" alt="Model mit Kordelkette, Creolen und feinen Armbändern"><figcaption>Kordelkette &amp; Creolen</figcaption></figure>
+      <figure class="onthul"><img src="assets/img/l-6.webp" width="640" height="800" loading="lazy" alt="Gelayerte Kordelketten und Panzerketten mit Anhänger, dazu Armreife"><figcaption>Layering in Gold</figcaption></figure>
+      <figure class="onthul"><img src="assets/img/l-10.webp" width="640" height="800" loading="lazy" alt="Model mit Schlangenkette, Schleifenanhänger und Ringen"><figcaption>Schleife &amp; Schlangenkette</figcaption></figure>
+      <figure class="onthul"><img src="assets/img/l-20.webp" width="640" height="800" loading="lazy" alt="Model mit feinen Ketten, Armbändern und Ringen"><figcaption>Feine Ketten &amp; Ringe</figcaption></figure>
+    </div>
+    <p class="onder-noot onthul">Etwas gesehen, das dir gefällt? Schick uns ein Foto per WhatsApp, wir helfen dir, das Modell zu finden.</p>
+  </div>
+</section>
+
+
+<section id="ueber-uns" data-pagina="ueber-uns" class="donker">
+  <div class="wrap verhaal">
+    <div>
+      <span class="pil onthul">Über uns</span>
+      <h2 class="onthul">Schmuck, der <em>zu dir passt.</em></h2>
+      <p class="lead onthul" style="margin-bottom:44px">Hochwertiger Edelstahlschmuck, der erschwinglich, langlebig und stilvoll ist. Damit du dich jeden Tag schön fühlst.</p>
+      <ol class="tijdlijn" id="tijdlijn">
+        <span class="vul" aria-hidden="true"></span>
+        <li><span class="jaar">01</span><h3>Erschwinglich</h3><p>Trendy Schmuckstücke für jeden, unabhängig vom Budget.</p></li>
+        <li><span class="jaar">02</span><h3>Langlebig</h3><p>Edelstahl hält lange und ist hypoallergen, auch für empfindliche Haut.</p></li>
+        <li><span class="jaar">03</span><h3>Für jeden Stil</h3><p>Von dezenten Stücken für den Alltag bis zum Statement für besondere Anlässe.</p></li>
+      </ol>
+    </div>
+    <div>
+      <blockquote class="citaat onthul">„Wir glauben, dass jeder das Recht hat, sich schön und selbstbewusst zu fühlen, unabhängig von seinem Budget.“<cite>Das Schmuck Paradies</cite></blockquote>
+      <div class="feiten">
+        <div class="feit onthul"><span class="tegel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c3.5 4.6 6 8 6 11a6 6 0 0 1-12 0c0-3 2.5-6.4 6-11z"/><path d="M9.5 14.5a2.6 2.6 0 0 0 2.5 2.5"/></svg></span><h3>Wasserfest</h3><p>100 % wasserfester Edelstahl, der sich nicht verfärbt und lange glänzt.</p></div>
+        <div class="feit onthul"><span class="tegel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19C5 10 10 5 20 4c-1 10-6 15-15 15z"/><path d="M5 19l8-8"/></svg></span><h3>Nickelfrei &amp; hypoallergen</h3><p>Unser Schmuck enthält kein Nickel und ist auch bei Nickelallergie sicher zu tragen.</p></div>
+        <div class="feit onthul"><span class="tegel"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="2"/></svg></span><h3>Oft verstellbar</h3><p>Viele Modelle lassen sich anpassen. Die genauen Maße findest du in den Produktinfos.</p></div>
+        <div class="feit onthul"><span class="tegel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7l9-4 9 4v10l-9 4-9-4z"/><path d="M3 7l9 4 9-4M12 11v10"/></svg></span><h3>Schnell bei dir</h3><p>Versand mit GLS innerhalb von 1 bis 2 Werktagen, mit Sendungsverfolgung bis an deine Tür.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" data-pagina="faq" class="licht">
+  <div class="wrap centr">
+    <span class="pil onthul">FAQ</span>
+    <h2 class="onthul">Gut zu <em>wissen.</em></h2>
+    <div class="faq-grid">
+      <div class="kolom"><details class="onthul"><summary>Aus welchem Material besteht der Schmuck?</summary><p>Der Schmuck besteht aus hochwertigem Edelstahl, auch als rostfreier Stahl bekannt. Bei jedem Produkt findest du weitere Informationen zum Material und zur Ausführung.</p></details><details class="onthul"><summary>Ist der Schmuck wasserfest?</summary><p>Der Edelstahlschmuck ist wasserfest und verfärbt sich nicht. Beachte bei Schmuckstücken mit zusätzlichen Materialien auch die jeweiligen Produktinformationen.</p></details><details class="onthul"><summary>Ist der Schmuck nickelfrei?</summary><p>Der Schmuck ist nickelfrei und hypoallergen. Die individuelle Verträglichkeit eines Materials kann jedoch von Person zu Person unterschiedlich sein.</p></details><details class="onthul"><summary>Ist der Schmuck verstellbar?</summary><p>Viele Schmuckstücke sind verstellbar. In den Produktinformationen findest du die Maße und erfährst, ob du die Größe anpassen kannst.</p></details><details class="onthul"><summary>Wo kann ich Lux Label kaufen?</summary><p>Du kannst den Schmuck auf www.dasschmuckparadies.de bestellen, auch ohne Kundenkonto.</p></details><details class="onthul"><summary>Wie hoch sind die Versandkosten?</summary><p>Ab einem Bestellwert von 75 € ist der Versand innerhalb Deutschlands kostenlos. Bei Bestellungen unter 75 € betragen die Versandkosten 5,95 €. Versendet wird nach Deutschland.</p></details><details class="onthul"><summary>Wann wird meine Bestellung versendet und wie lange dauert die Lieferung?</summary><p>Deine Bestellung wird innerhalb von 1 bis 2 Werktagen mit GLS versendet. Die Lieferzeit beträgt 2 bis 4 Werktage. Über den Link zur Sendungsverfolgung von GLS siehst du den aktuellen Status deines Pakets.</p></details></div>
+      <div class="kolom"><details class="onthul"><summary>Welche Zahlungsmethoden kann ich nutzen?</summary><p>Beim Bezahlen siehst du, welche Zahlungsmethoden für deine Bestellung verfügbar sind. Die Preise enthalten die Mehrwertsteuer, die Versandkosten werden beim Bezahlen separat ausgewiesen.</p></details><details class="onthul"><summary>Kann ich meine Bestellung noch ändern oder stornieren?</summary><p>Kontaktiere den Kundenservice so schnell wie möglich und gib deine Bestellnummer an. Sobald deine Bestellung bearbeitet oder versendet wurde, ist eine Änderung oder Stornierung möglicherweise nicht mehr möglich.</p></details><details class="onthul"><summary>Kann ich meine Bestellung zurückgeben?</summary><p>Ja. Teile innerhalb von 14 Tagen nach Erhalt mit, dass du deine Bestellung ganz oder teilweise zurückgeben möchtest, über dein Kundenkonto oder per Mail an info@dasschmuckparadies.de. Danach hast du weitere 14 Tage für die Rücksendung. Leg bitte die originale Schmuckkarte, die Originalverpackung sowie deinen Namen und deine Bestellnummer bei. Die Rücksendekosten trägst du selbst.</p></details><details class="onthul"><summary>Wann erhalte ich mein Geld zurück?</summary><p>In der Regel innerhalb von 5 Werktagen nach Eingang und Bearbeitung deiner Rücksendung, über dieselbe Zahlungsmethode wie bei deiner Bestellung. Gibst du die gesamte Bestellung zurück, werden auch die Versandkosten von 5,95 € erstattet, bei einer Teilrücksendung nicht.</p></details><details class="onthul"><summary>Habe ich eine Garantie auf meinen Schmuck?</summary><p>Ja, auf alle Schmuckstücke gibt es eine freiwillige Händlergarantie von 30 Tagen. Schäden durch unsachgemäßen Gebrauch, normale Abnutzung und Verlust sind davon ausgeschlossen. Deine gesetzlichen Rechte bleiben uneingeschränkt bestehen.</p></details><details class="onthul"><summary>Wann ist der Kundenservice erreichbar?</summary><p>Montag bis Freitag von 9:30 bis 17 Uhr, per Mail an info@dasschmuckparadies.de oder per WhatsApp unter +49 1520 7349274.</p></details><details class="onthul"><summary>Gibt es Geschenkgutscheine?</summary><p>Nein, Geschenkgutscheine werden derzeit nicht verkauft.</p></details></div>
+    </div>
+  </div>
+</section>
+
+<section id="kontakt" data-pagina="kontakt">
+  <div class="wrap contact">
+    <div class="onthul">
+      <span class="pil">Kontakt</span>
+      <h2>Wir helfen <em>dir gern.</em></h2>
+      <p class="lead">Am schnellsten bestellst du direkt bei Das Schmuck Paradies. Eine Frage zu Größe oder Material? Stell sie hier. Deine Nachricht geht per Mail direkt an den Kundenservice.</p>
+      <div class="knoppen"><a class="knop knop-goud" href="https://www.dasschmuckparadies.de" rel="noopener">Zum Shop <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+      <noscript><div class="knoppen"><a class="knop knop-donker" href="mailto:info@dasschmuckparadies.de">Mail schreiben</a></div></noscript>
+    </div>
+    <form class="kaart form onthul" id="waform" aria-label="Frage per Mail stellen" novalidate>
+      <label id="lbl-thema">Worum geht es?</label>
+      <div class="chips" id="themas" role="group" aria-labelledby="lbl-thema">
+        <button type="button" aria-pressed="false">Armbänder</button><button type="button" aria-pressed="false">Ketten</button><button type="button" aria-pressed="false">Ohrringe</button><button type="button" aria-pressed="false">Ringe</button><button type="button" aria-pressed="false">Größe &amp; Länge</button><button type="button" aria-pressed="false">Material</button>
+      </div>
+      <label for="naam">Dein Name</label>
+      <input id="naam" name="naam" autocomplete="given-name" placeholder="z. B. Anna">
+      <span class="fout" id="naam-fout">Bitte gib deinen Namen ein.</span>
+      <label for="bericht" id="lbl-bericht">Deine Frage</label>
+      <textarea id="bericht" name="bericht" placeholder="Schreib uns, was du wissen möchtest"></textarea>
+      <button class="knop knop-donker" type="submit">Per Mail senden <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></button>
+      <p class="klein">Dein Mailprogramm öffnet sich mit deiner Nachricht an info@dasschmuckparadies.de. Gesendet wird erst, wenn du dort auf Senden klickst.</p>
+    </form>
+    <ul class="lijst onthul">
+      <li><a href="https://wa.me/4915207349274" target="_blank" rel="noopener"><span class="cirkel"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.8z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.6-2-1-1 .8c-1-.4-2.2-1.6-2.6-2.6l.8-1-1-2z" fill="currentColor" stroke="none"/></svg></span><span><b>WhatsApp</b><small>+49 1520 7349274<br>Mo bis Fr, 9:30 bis 17 Uhr</small></span></a></li>
+      <li><a href="mailto:info@dasschmuckparadies.de"><span class="cirkel"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><span><b>Mail</b><small>info@dasschmuckparadies.de<br>Mo bis Fr, 9:30 bis 17 Uhr</small></span></a></li>
+      <li><a href="https://www.instagram.com/dasschmuckparadies/" target="_blank" rel="noopener"><span class="cirkel"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></span><span><b>Nachricht auf Instagram</b><small>@dasschmuckparadies</small></span></a></li>
+      <li><a href="https://www.facebook.com/people/Dasschmuckparadiesde/61552113660767/" target="_blank" rel="noopener"><span class="cirkel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></span><span><b>Facebook</b><small>Das Schmuck Paradies</small></span></a></li>
+    </ul>
+  </div>
+</section>
+
+<section id="instagram" data-pagina="start" class="insta creme">
+  <div class="wrap">
+    <div class="ig-ring onthul"><div>DSP</div></div>
+    <span class="pil onthul">@dasschmuckparadies</span>
+    <h2 class="onthul">Folge uns <em>auf Instagram.</em></h2>
+    <p class="lead onthul" style="margin:0 auto">Neue Modelle, Stylingideen und Trends. Zeig uns deinen Look mit #dasschmuckparadies.</p>
+    <div class="cijfers onthul"><div><b>5.790</b><span>Follower</span></div></div>
+    <div class="knoppen onthul">
+      <a class="knop knop-goud" href="https://www.instagram.com/dasschmuckparadies/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg> Auf Instagram folgen</a>
+      <a class="knop knop-rand" href="https://www.facebook.com/people/Dasschmuckparadiesde/61552113660767/" target="_blank" rel="noopener">Facebook ansehen</a>
+    </div>
+  </div>
+</section>
+
+<section id="impressum" data-pagina="impressum" class="impressum">
+  <div class="wrap">
+    <span class="pil">Impressum</span>
+    <h2>Rechtliche <em>Angaben.</em></h2>
+    <div class="imp-grid">
+      <div><b>Anbieter</b><br>Schmuck Paradies GmbH<br>Bismarckstraße 100<br>41061 Mönchengladbach<br>Deutschland</div>
+      <div><b>Kontakt</b><br>Telefon/WhatsApp: +49 1520 7349274<br>Mail: info@dasschmuckparadies.de</div>
+      <div><b>Register</b><br>HRB 22031<br>UStIdNr.: DE368707999<br>Geschäftsführer: Cas Simon Groen
+            </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="voet">
+  <div class="wrap">
+    <div class="voet-grid">
+      <div><span class="logo">LUX LABEL</span><p>Premiumschmuck aus Edelstahl. In Deutschland erhältlich bei Das Schmuck Paradies.</p></div>
+      <div><h4>Kollektionen</h4><ul><li><a href="#kollektionen">Essentials</a></li><li><a href="#kollektionen">Premium</a></li><li><a href="#kollektionen">Design your own</a></li><li><a href="#service">Versand &amp; Service</a></li></ul></div>
+      <div><h4>Kontakt</h4><ul><li><a href="https://wa.me/4915207349274" target="_blank" rel="noopener">WhatsApp</a></li><li><a href="mailto:info@dasschmuckparadies.de">Mail</a></li><li><a href="#faq">FAQ</a></li><li><a href="#impressum">Impressum</a></li></ul></div>
+      <div><h4>Folge uns</h4><ul><li><a href="https://www.instagram.com/dasschmuckparadies/" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.facebook.com/people/Dasschmuckparadiesde/61552113660767/" target="_blank" rel="noopener">Facebook</a></li><li><a href="https://www.dasschmuckparadies.de" rel="noopener">Onlineshop</a></li></ul></div>
+    </div>
+    <div class="voet-onder">
+      <span>© 2026 Lux Label · erhältlich bei Das Schmuck Paradies · Schmuck Paradies GmbH</span>
+      <span><a href="https://www.dasschmuckparadies.de/pages/allgemeine-geschaftsbedingungen" rel="noopener">AGB</a> · <a href="https://www.dasschmuckparadies.de/policies/privacy-policy" rel="noopener">Datenschutz</a> · <a href="#impressum">Impressum</a></span>
+    </div>
+  </div>
+</footer>
+
+<script>
+document.documentElement.classList.add('js');
+(function(){
+var rm=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+var TITEL={start:'Lux Label | Schmuck für jeden Tag',kollektionen:'Kollektionen | Lux Label',service:'Versand & Service | Lux Label',lookbook:'Lookbook | Lux Label','ueber-uns':'Über uns | Lux Label',faq:'FAQ | Lux Label',kontakt:'Kontakt | Lux Label',impressum:'Impressum | Lux Label'};
+var secties=[].slice.call(document.querySelectorAll('[data-pagina]'));
+var alias={top:'start','':'start',instagram:'start'};
+if('scrollRestoration' in history)history.scrollRestoration='manual';
+function toon(){var h=decodeURIComponent(location.hash.replace('#',''));var p=alias.hasOwnProperty(h)?alias[h]:h;if(!TITEL[p])p='start';
+secties.forEach(function(sc){sc.classList.toggle('actief',sc.getAttribute('data-pagina')===p)});
+document.title=TITEL[p];
+[].forEach.call(document.querySelectorAll('.menu a,.paneel li a'),function(a){var t=a.getAttribute('href').slice(1);if((alias[t]||t)===p)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+var doel=h&&document.getElementById(h);window.scrollTo(0,doel&&h==='instagram'?doel.getBoundingClientRect().top+pageYOffset-70:0);
+var hv=document.querySelector('.hero-video');if(hv){if(p==='start'&&!rm){var pr=hv.play();if(pr&&pr.catch)pr.catch(function(){})}else hv.pause()}
+setTimeout(function(){window.dispatchEvent(new Event('resize'));window.dispatchEvent(new Event('scroll'))},30)}
+addEventListener('hashchange',toon);toon();
+
+var hv=document.querySelector('.hero-video');if(hv){if(rm){hv.pause();hv.removeAttribute('autoplay')}else{hv.addEventListener('playing',function(){hv.classList.add('speelt')});if(document.querySelector('.hero').classList.contains('actief')){var pr=hv.play();if(pr&&pr.catch)pr.catch(function(){})}else hv.pause()}}
+
+var hb=document.querySelector('.hamb'),pn=document.getElementById('paneel');
+function zet(o){hb.setAttribute('aria-expanded',o);hb.setAttribute('aria-label',o?'Menü schließen':'Menü öffnen');pn.classList.toggle('open',o)}
+hb.addEventListener('click',function(e){e.stopPropagation();zet(hb.getAttribute('aria-expanded')!=='true')});
+pn.addEventListener('click',function(e){if(e.target.closest('a'))zet(false)});
+document.addEventListener('click',function(e){if(pn.classList.contains('open')&&!pn.contains(e.target))zet(false)});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&pn.classList.contains('open')){zet(false);hb.focus()}});
+
+var on=document.querySelectorAll('.onthul');
+if(rm||!('IntersectionObserver' in window)){on.forEach(function(el){el.classList.add('zichtbaar')})}else{
+var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){var el=en.target,sib=el.parentElement?[].slice.call(el.parentElement.children).filter(function(c){return c.classList.contains('onthul')}):[];el.style.transitionDelay=Math.min(sib.indexOf(el),5)*70+'ms';el.classList.add('zichtbaar');io.unobserve(el)}})},{rootMargin:'0px 0px -8% 0px'});
+on.forEach(function(el){io.observe(el)})}
+
+var pk=[].slice.call(document.querySelectorAll('.pk')),sec=document.getElementById('service'),act=null,tik=false;
+function kies(){tik=false;var mq=window.matchMedia('(hover:none),(max-width:1024px)').matches;if(!mq){if(act){act.classList.remove('actief');act=null}return}
+var r=sec.getBoundingClientRect(),m=innerHeight/2;if(r.bottom<m*0.4||r.top>m*1.6){if(act){act.classList.remove('actief');act=null}return}
+if(typeof pkSlide!=='undefined'&&pkSlide){if(pkSlide!==act){if(act)act.classList.remove('actief');pkSlide.classList.add('actief');act=pkSlide}return}
+var best=null,bd=1e9;pk.forEach(function(k){var b=k.getBoundingClientRect(),d=Math.abs(b.top+b.height/2-m);if(d<bd){bd=d;best=k}});
+if(best!==act){if(act)act.classList.remove('actief');best.classList.add('actief');act=best}}
+addEventListener('scroll',function(){if(!tik){tik=true;requestAnimationFrame(kies)}},{passive:true});addEventListener('resize',kies);kies();
+
+function slider(g,d,label,onAct){var cs=[].slice.call(g.children).filter(function(c){return c.nodeType===1});
+function pl(){return parseFloat(getComputedStyle(g).paddingLeft)||0}
+function pos(c){return c.offsetLeft-g.offsetLeft-pl()}
+cs.forEach(function(c,i){var b=document.createElement('button');b.type='button';b.setAttribute('aria-label',label+' '+(i+1)+' von '+cs.length);b.addEventListener('click',function(){g.scrollTo({left:pos(c),behavior:rm?'auto':'smooth'})});d.appendChild(b)});
+function act(){var l=g.scrollLeft,best=0,bd=1e9;cs.forEach(function(c,i){var x=Math.abs(pos(c)-l);if(x<bd){bd=x;best=i}});if(g.scrollWidth>g.clientWidth+4&&l+g.clientWidth>=g.scrollWidth-4)best=cs.length-1;[].forEach.call(d.children,function(b,i){b.setAttribute('aria-current',i===best)});if(onAct)onAct(cs[best],g.scrollWidth>g.clientWidth+4)}
+g.addEventListener('scroll',function(){requestAnimationFrame(act)},{passive:true});addEventListener('resize',act);act();return act}
+slider(document.getElementById('kolgrid'),document.getElementById('koldots'),'Kollektion');
+slider(document.getElementById('uspgrid'),document.getElementById('uspdots'),'Vorteil');
+var pkSlide=null;slider(document.getElementById('pkgrid'),document.getElementById('pkdots'),'Karte',function(c,isS){pkSlide=isS?c:null;kies()});
+
+var tl=document.getElementById('tijdlijn'),vul=tl.querySelector('.vul'),items=[].slice.call(tl.querySelectorAll('li'));
+function tel(el){var doel=+el.dataset.jaar;if(!doel)return;if(rm){el.textContent=doel;return}var start=doel-40,t0=null;function f(t){if(!t0)t0=t;var p=Math.min((t-t0)/1300,1),e=1-Math.pow(1-p,3);el.textContent=Math.round(start+(doel-start)*e);if(p<1)requestAnimationFrame(f)}requestAnimationFrame(f)}
+function tlScroll(){var r=tl.getBoundingClientRect(),m=innerHeight*0.62,h=Math.max(0,Math.min(r.height-16,m-r.top));vul.style.height=(rm?r.height-16:h)+'px';
+items.forEach(function(li){var b=li.getBoundingClientRect();if(!li.classList.contains('aan')&&(rm||b.top<m)){li.classList.add('aan');tel(li.querySelector('.jaar'))}})}
+addEventListener('scroll',function(){requestAnimationFrame(tlScroll)},{passive:true});tlScroll();
+
+var f=document.getElementById('waform'),naam=document.getElementById('naam'),fout=document.getElementById('naam-fout'),ber=document.getElementById('bericht');
+f.querySelectorAll('#themas button').forEach(function(b){b.addEventListener('click',function(){b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true')})});
+naam.addEventListener('input',function(){fout.classList.remove('zie')});
+f.addEventListener('submit',function(e){e.preventDefault();if(!naam.value.trim()){fout.classList.add('zie');naam.focus();return}
+var th=[].slice.call(f.querySelectorAll('#themas button[aria-pressed=true]')).map(function(b){return b.textContent});
+var onderwerp='Frage'+(th.length?' zu '+th.join(', '):'')+', '+naam.value.trim();
+var t='Hallo,\n\n'+(ber.value.trim()||'ich habe eine Frage.')+'\n\nViele Grüße\n'+naam.value.trim();
+location.href='mailto:info@dasschmuckparadies.de?subject='+encodeURIComponent(onderwerp)+'&body='+encodeURIComponent(t)});
+})();
+</script>
+</body>
+</html>
